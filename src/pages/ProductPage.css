@@ -1,0 +1,18 @@
+.product-page.container {
+  padding: 1rem;
+}
+.page-title {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+.muted {
+  color: #666;
+}
+.error {
+  color: #a00;
+}
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
